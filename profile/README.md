@@ -1,50 +1,9 @@
-<h1 align="center">SAPIANS Labs</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/sapians-labs/.github/main/profile/assets/capa.jpg" alt="SAPIANS Labs: ferramentas internas, feitas para uso próprio" width="100%"></p>
 
-<p align="center">
-  <strong>Internal instruments that serve our own work. Not products.</strong>
-</p>
+Aqui ficam as ferramentas que a [SAPIANS](https://github.com/sapians-hq) constrói para o próprio trabalho. Não são produtos.
 
-<p align="center">
-  <a href="https://github.com/sapians-hq">sapians-hq</a>
-  ·
-  <a href="mailto:hello@sapians.com.br">hello@sapians.com.br</a>
-  ·
-  São Paulo, Brazil
-</p>
+- **O que entra**: ferramenta usada só por nós, mesmo que esteja madura.
+- **O que sai**: aquilo de que alguém de fora passa a depender.
+- **O que esperar**: nenhum suporte e nenhuma garantia de estabilidade. As interfaces mudam sem aviso.
 
----
-
-## Read this before using anything here
-
-Repositories in this organisation carry **no stability guarantee, no support,
-and no promise of continuity**. Interfaces change without notice.
-
-That is the point of the namespace, not a defect of it. Keeping internal tooling
-visibly separate is what lets [`sapians-hq`](https://github.com/sapians-hq) mean
-something — systems people outside SAPIANS depend on — and
-[`sapians-research`](https://github.com/sapians-research) mean something else
-again: work meant to be cited.
-
-If you need something you can depend on, it is not here.
-
-## What belongs here
-
-One test, and it is about **audience**, not maturity: *does anyone outside
-SAPIANS depend on this?* If the answer is no, it belongs here — however mature
-the engineering, however active the development.
-
-That distinction matters because the two are easy to confuse. Some repositories
-here are worked on daily and carry stricter gates than parts of the product;
-others have been dormant for months. What they share is not a stage of life. It
-is that their only user is us.
-
-Work moves out of Labs when someone outside starts depending on it, not when it
-reaches some threshold of polish.
-
-## Contact
-
-[hello@sapians.com.br](mailto:hello@sapians.com.br)
-
-<p align="center">
-  <sub>SAPIANS Estúdio de Soluções em Negócios Ltda · São Paulo, Brazil</sub>
-</p>
+[sapians.com.br](https://sapians.com.br) · [hello@sapians.com.br](mailto:hello@sapians.com.br) · [Segurança](https://github.com/sapians-labs/.github/blob/main/SECURITY.md)
